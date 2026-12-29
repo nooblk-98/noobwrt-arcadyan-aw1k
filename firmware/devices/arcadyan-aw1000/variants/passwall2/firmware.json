@@ -5,27 +5,27 @@
   "target": "qualcommax",
   "subtarget": "ipq807x",
   "profile": "arcadyan_aw1000",
-  "version": "25.12.5",
+  "version": "25.12.7",
   "source": {
     "url": "https://github.com/openwrt/openwrt.git",
-    "commit": "f0a60eee2fe051741c643ea6118718aae1ef17fb"
+    "commit": "9b2171e9c4934faed2e074f9075c26686b55b505"
   },
   "feeds": {
     "packages": {
       "url": "https://git.openwrt.org/feed/packages.git",
-      "commit": "5caa62e0bc9f7fb9b0c12a23267bceb7724214dd"
+      "commit": "68f46d5b72031fee03fb43cce1ec09899c4e7dc2"
     },
     "luci": {
       "url": "https://git.openwrt.org/project/luci.git",
-      "commit": "128a7812f4be233c5dd7f7466f534fd888785caf"
+      "commit": "4574ce50db23612dffab7edd4ea2c3ac4bdc72c6"
     },
     "routing": {
       "url": "https://git.openwrt.org/feed/routing.git",
-      "commit": "3d7d0dc7fa43d3eb09498417407e95a6552e5312"
+      "commit": "bfe1c696846e6c5bf69df97d155f639879cf9729"
     },
     "telephony": {
       "url": "https://git.openwrt.org/feed/telephony.git",
-      "commit": "2618106d5846a4a542fdf5809f0d3ed228ce439b"
+      "commit": "c58ec5a6703966dcccb53d0919698c8aba3a9ef5"
     },
     "video": {
       "url": "https://github.com/openwrt/video.git",

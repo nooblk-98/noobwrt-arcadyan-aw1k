@@ -2,7 +2,7 @@
 
 Each `devices/arcadyan-aw1000/variants/<variant>/firmware.json` is its variant’s canonical build recipe. Package selection is `packages.json`; additional configuration is `kconfig`; router defaults are under `files/`; reviewed device policy is in `hooks/`. Edit these files here, not in the builder.
 
-The source and all feeds are locked to full commits. The Go toolchain override and PassWall2 override also use immutable commits; Xray and Tailscale source versions have SHA-256 pins in the device hook. Host compiler/container dependencies and package downloads are not claimed bit-reproducible. The selected OpenWrt baseline is v25.12.5, matching the previous GitHub workflow default.
+The source and all feeds are locked to full commits. The Go toolchain override and PassWall2 override also use immutable commits; Xray and Tailscale source versions have SHA-256 pins in the device hook. Host compiler/container dependencies and package downloads are not claimed bit-reproducible. The selected OpenWrt baseline is v25.12.7.
 
 ## Migration baseline
 
@@ -65,4 +65,4 @@ Add a device/variant descriptor with its real OpenWrt target/subtarget/profile, 
 - `passwall1`: luci-app-passwall 26.1.1-1 (commit `0d24d8fc24d9eb508a4df599a0a4d673c8a35cc7`), Xray-core 25.12.8 with the original SHA-256 pin. No PassWall2 Go or Tailscale override is applied.
 - `passwall2`: luci-app-passwall2 26.9.16-1, Xray-core 26.9.9 and its existing Go/Tailscale overrides.
 
-Both use locked OpenWrt v25.12.5 and feed revisions, retain their complete package baseline (with ModemManager replacing QModem) plus feed-provided FXS, and keep separate overlays and device hooks. Definition validation is not a full compile or hardware flash test.
+Both use locked OpenWrt v25.12.7 and feed revisions, retain their complete package baseline (with ModemManager replacing QModem) plus feed-provided FXS, and keep separate overlays and device hooks. Definition validation is not a full compile or hardware flash test.
